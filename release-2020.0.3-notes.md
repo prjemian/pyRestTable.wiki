@@ -1,22 +1,23 @@
-## 2020.0.3rc1
+## 2020.0.3rc2
 
-* **date/time**: 2020-11-09 17:21:10.302750
-* **release**: 2020.0.3rc1
+* **date/time**: 2020-11-09 17:29:39.857019
+* **release**: 2020.0.3rc2
 * **documentation**: https://pyresttable.readthedocs.io/
 * **milestone**: [2020.0.3](https://api.github.com/repos/prjemian/pyRestTable/milestones/3)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 1
+[New Tags](#tags) | 2
 [Pull Requests](#pull-requests) | 10
 [Issues](#issues) | 6
-[Commits](#commits) | 43
+[Commits](#commits) | 44
 
 ### Tags
 
 tag | date | name
 -----  |  -----  |  -----
 [423c111](https://github.com/prjemian/pyRestTable/commit/423c111c9403c028161f2c7b9319ee2bff68a2d4) | 2020-11-09 | 2020.0.3rc1
+[c03aabf](https://github.com/prjemian/pyRestTable/commit/c03aabfd35f820622e6f33e7bc82c243aa374f10) | 2020-11-09 | 2020.0.3rc2
 
 ### Pull Requests
 
@@ -91,3 +92,4 @@ commit | date | message
 [b390522](https://github.com/prjemian/pyRestTable/commit/b390522f1434b9e31f69f7011ae38d35681347ac) | 2020-11-09 | CI #48 py3.9
 [0904824](https://github.com/prjemian/pyRestTable/commit/090482493cf788a6ae39af5edbd66575b4dd92c3) | 2020-11-09 | Merge pull request #47 from prjemian/46-QA
 [423c111](https://github.com/prjemian/pyRestTable/commit/423c111c9403c028161f2c7b9319ee2bff68a2d4) | 2020-11-09 | Merge pull request #49 from prjemian/48-py39
+[c03aabf](https://github.com/prjemian/pyRestTable/commit/c03aabfd35f820622e6f33e7bc82c243aa374f10) | 2020-11-09 | 2020.0.3rc2
