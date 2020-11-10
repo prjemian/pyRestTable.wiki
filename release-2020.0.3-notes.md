@@ -1,6 +1,6 @@
 ## 2020.0.3rc4
 
-* **date/time**: 2020-11-09 17:40:04.040881
+* **date/time**: 2020-11-09 18:08:59.930792
 * **release**: 2020.0.3rc4
 * **documentation**: https://pyresttable.readthedocs.io/
 * **milestone**: [2020.0.3](https://api.github.com/repos/prjemian/pyRestTable/milestones/3)
