@@ -1,26 +1,27 @@
-## 2020.0.3rc5
+## 2020.0.3rc6
 
-* **date/time**: 2020-11-09 23:31:05.002779
-* **release**: 2020.0.3rc5
+* **date/time**: 2020-11-09 23:46:01.996091
+* **release**: [2020.0.3rc6](https://github.com/prjemian/pyRestTable/tag/2020.0.3rc6) 
 * **documentation**: https://pyresttable.readthedocs.io/
 * **milestone**: [2020.0.3](https://api.github.com/repos/prjemian/pyRestTable/milestones/3)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 5
+[New Tags](#tags) | 6
 [Pull Requests](#pull-requests) | 10
 [Issues](#issues) | 6
-[Commits](#commits) | 49
+[Commits](#commits) | 50
 
 ### Tags
 
-tag | date | name
+tag | date | commit
 -----  |  -----  |  -----
-[515db9d](https://github.com/prjemian/pyRestTable/commit/515db9d06f0aface8ca0be70eb5e70671903703e) | 2020-11-10 | 2020.0.3rc5
-[0b3ea0b](https://github.com/prjemian/pyRestTable/commit/0b3ea0b35c19b3ef23f314faaf3e341c36a5f1fa) | 2020-11-09 | 2020.0.3rc4
-[18fd8fd](https://github.com/prjemian/pyRestTable/commit/18fd8fd400da43a167008af68838d3914b9b04ca) | 2020-11-09 | 2020.0.3rc3
-[c03aabf](https://github.com/prjemian/pyRestTable/commit/c03aabfd35f820622e6f33e7bc82c243aa374f10) | 2020-11-09 | 2020.0.3rc2
-[423c111](https://github.com/prjemian/pyRestTable/commit/423c111c9403c028161f2c7b9319ee2bff68a2d4) | 2020-11-09 | 2020.0.3rc1
+[2020.0.3rc6](https://github.com/prjemian/pyRestTable/tag/2020.0.3rc6) | 2020-11-10 | [e094ee7](https://github.com/prjemian/pyRestTable/commit/e094ee7fb5fcd6746af3696932f36d847b710e06)
+[2020.0.3rc5](https://github.com/prjemian/pyRestTable/tag/2020.0.3rc5) | 2020-11-10 | [515db9d](https://github.com/prjemian/pyRestTable/commit/515db9d06f0aface8ca0be70eb5e70671903703e)
+[2020.0.3rc4](https://github.com/prjemian/pyRestTable/tag/2020.0.3rc4) | 2020-11-09 | [0b3ea0b](https://github.com/prjemian/pyRestTable/commit/0b3ea0b35c19b3ef23f314faaf3e341c36a5f1fa)
+[2020.0.3rc3](https://github.com/prjemian/pyRestTable/tag/2020.0.3rc3) | 2020-11-09 | [18fd8fd](https://github.com/prjemian/pyRestTable/commit/18fd8fd400da43a167008af68838d3914b9b04ca)
+[2020.0.3rc2](https://github.com/prjemian/pyRestTable/tag/2020.0.3rc2) | 2020-11-09 | [c03aabf](https://github.com/prjemian/pyRestTable/commit/c03aabfd35f820622e6f33e7bc82c243aa374f10)
+[2020.0.3rc1](https://github.com/prjemian/pyRestTable/tag/2020.0.3rc1) | 2020-11-09 | [423c111](https://github.com/prjemian/pyRestTable/commit/423c111c9403c028161f2c7b9319ee2bff68a2d4)
 
 ### Pull Requests
 
@@ -52,6 +53,7 @@ issue | date | title
 
 commit | date | message
 -----  |  -----  |  -----
+[e094ee7](https://github.com/prjemian/pyRestTable/commit/e094ee7fb5fcd6746af3696932f36d847b710e06) | 2020-11-10 | PKG : URLs for tags
 [515db9d](https://github.com/prjemian/pyRestTable/commit/515db9d06f0aface8ca0be70eb5e70671903703e) | 2020-11-10 | PKG sort commits by datetime
 [b4b2878](https://github.com/prjemian/pyRestTable/commit/b4b2878da4bb941a0e146792090a4f7e34aae487) | 2020-11-10 | PKG sorting
 [0d40033](https://github.com/prjemian/pyRestTable/commit/0d400333426b6262f76b9d2a0ed08cd709b05539) | 2020-11-10 | PKG for 2020.0.3rc5
